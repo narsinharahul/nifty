@@ -1,2 +1,6 @@
 
 learning the git cammands.
+<<<<<<< HEAD
+=======
+this is very exciting.
+>>>>>>> feature1
